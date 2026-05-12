@@ -1,0 +1,2 @@
+# skripsi
+buat skripsi
